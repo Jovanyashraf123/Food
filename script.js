@@ -14,14 +14,14 @@ const categories = [
 // menuImages: مصفوفة بمسارات صور المنيو (تقدر تحط أكتر من صورة للمطعم الواحد)
 // مثال: menuImages: ["images/menus/amir-1.jpg", "images/menus/amir-2.jpg"]
 const restaurants = [
-  { id: 1,  name: "PAK PAK",img:"445707173_778963777659625_6236563415329810826_n.jpg" ,  category: "chicken",  phone: "01223438049", address: "شارع الجمهورية", rating: 4.5, menuImages: ["642790481_1231286525760679_6902190202632386770_n.jpg","642790481_1231286525760679_6902190202632386770_n.jpg"] },
-  { id: 2,  name: "كبابجي البلد",    category: "grills",  phone: "01000000002", address: "ميدان المحطة",   rating: 4.2, menuImages: ["images/menus/menu-2.svg"] },
-  { id: 3,  name: "كريسبي تشيكن",    category: "chicken", phone: "01000000003", address: "شارع النيل",      rating: 4.0, menuImages: ["images/menus/menu-3.svg"] },
-  { id: 4,  name: "دجاجة الريف",     category: "chicken", phone: "01000000004", address: "شارع الجامعة",    rating: 3.8, menuImages: ["images/menus/menu-4.svg"] },
-  { id: 5,  name: "كريب لاند",       category: "crepe",   phone: "01000000005", address: "الكورنيش",        rating: 4.6, menuImages: ["images/menus/menu-5.svg"] },
-  { id: 6,  name: "سويت كريب",       category: "crepe",   phone: "01000000006", address: "شارع الجمهورية", rating: 4.1, menuImages: ["images/menus/menu-6.svg"] },
-  { id: 7,  name: "بيتزا هوم",       category: "pizza",   phone: "01000000007", address: "شارع المحافظة",  rating: 4.3, menuImages: ["images/menus/menu-7.svg"] },
-  { id: 8,  name: "بيتزا الإيطالي",  category: "pizza",   phone: "01000000008", address: "ميدان المحطة",   rating: 4.7, menuImages: ["images/menus/menu-8.svg"] },
+  { id: 1,  name: "pak pak🐔",  img:"445707173_778963777659625_6236563415329810826_n.jpg" ,  category: "chicken",  phone1: "01012786883",phone2: "01104187272", address: "ش عاطف بركات", rating: 4.5, menuImages: ["642790481_1231286525760679_6902190202632386770_n.jpg","642790481_1231286525760679_6902190202632386770_n.jpg"] },
+  { id: 2,  name: "chicken gold🐔",img:"chicken gold/777396568_1049996568003175_318760252930595502_n.jpg"  ,  category: "chicken",  phone1: "01271155140",phone2: "01043060718", address: "شارع الصابحة",   rating: 4.2, menuImages: ["chicken gold/776627924_1051707307832101_8773365597123344263_n.jpg"] },
+  { id: 3,  name: "كريسبي تشيكن",    category: "chicken", phone1: "01000000003", address: "شارع النيل",      rating: 4.0, menuImages: ["images/menus/menu-3.svg"] },
+  { id: 4,  name: "دجاجة الريف",     category: "chicken", phone1: "01000000004", address: "شارع الجامعة",    rating: 3.8, menuImages: ["images/menus/menu-4.svg"] },
+  { id: 5,  name: "كريب لاند",       category: "crepe",   phone1: "01000000005", address: "الكورنيش",        rating: 4.6, menuImages: ["images/menus/menu-5.svg"] },
+  { id: 6,  name: "سويت كريب",       category: "crepe",   phone1: "01000000006", address: "شارع الجمهورية", rating: 4.1, menuImages: ["images/menus/menu-6.svg"] },
+  { id: 7,  name: "بيتزا هوم",       category: "pizza",   phone1: "01000000007", address: "شارع المحافظة",  rating: 4.3, menuImages: ["images/menus/menu-7.svg"] },
+  { id: 8,  name: "بيتزا الإيطالي",  category: "pizza",   phone1: "01000000008", address: "ميدان المحطة",   rating: 4.7, menuImages: ["images/menus/menu-8.svg"] },
 ];
 
 /* =========================================================
@@ -115,7 +115,8 @@ function openDetails(id) {
             : `<p class="img-missing">المنيو هيتضاف قريباً.</p>`
         }
       </div>
-      <a class="call-btn" href="tel:${r.phone}">اتصل بالمطعم: ${r.phone}</a>
+      <a class="call-btn" href="tel:${r.phone1}">اتصل بالمطعم: ${r.phone1}</a>
+      <a class="call-btn" href="tel:${r.phone2}">اتصل بالمطعم: ${r.phone2}</a>
     </div>
   `;
 
