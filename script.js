@@ -5,23 +5,22 @@
    ========================================================= */
 const categories = [
   { key: "all",     label: "الكل" },
-  { key: "grills",  label: "مشويات" },
+  { key: "tk",  label: "كبده وسجق" },
   { key: "chicken", label: "فرايد تشيكن" },
-  { key: "crepe",   label: "كريب" },
-  { key: "pizza",   label: "بيتزا" },
+  { key: "crepe",   label: "كريب و بيتزا" },
 ];
 
 // menuImages: مصفوفة بمسارات صور المنيو (تقدر تحط أكتر من صورة للمطعم الواحد)
 // مثال: menuImages: ["images/menus/amir-1.jpg", "images/menus/amir-2.jpg"]
 const restaurants = [
-  { id: 1,  name: "pak pak🐔",  img:"445707173_778963777659625_6236563415329810826_n.jpg" ,  category: "chicken",  phone1: "01012786883",phone2: "01104187272", address: "ش عاطف بركات", rating: 4.5, menuImages: ["642790481_1231286525760679_6902190202632386770_n.jpg","642790481_1231286525760679_6902190202632386770_n.jpg"] },
+  { id: 1,  name: "pak pak🐔",  img:"pak pak/445707173_778963777659625_6236563415329810826_n.jpg" ,  category: "chicken",  phone1: "01012786883",phone2: "01104187272", address: "ش عاطف بركات", rating: 4.5, menuImages: ["pak pak/642790481_1231286525760679_6902190202632386770_n.jpg","pak pak/642790481_1231286525760679_6902190202632386770_n.jpg"] },
   { id: 2,  name: "chicken gold🐔",img:"chicken gold/777396568_1049996568003175_318760252930595502_n.jpg"  ,  category: "chicken",  phone1: "01271155140",phone2: "01043060718", address: "شارع الصابحة",   rating: 4.2, menuImages: ["chicken gold/776627924_1051707307832101_8773365597123344263_n.jpg"] },
-  { id: 3,  name: "كريسبي تشيكن",    category: "chicken", phone1: "01000000003", address: "شارع النيل",      rating: 4.0, menuImages: ["images/menus/menu-3.svg"] },
-  { id: 4,  name: "دجاجة الريف",     category: "chicken", phone1: "01000000004", address: "شارع الجامعة",    rating: 3.8, menuImages: ["images/menus/menu-4.svg"] },
-  { id: 5,  name: "كريب لاند",       category: "crepe",   phone1: "01000000005", address: "الكورنيش",        rating: 4.6, menuImages: ["images/menus/menu-5.svg"] },
-  { id: 6,  name: "سويت كريب",       category: "crepe",   phone1: "01000000006", address: "شارع الجمهورية", rating: 4.1, menuImages: ["images/menus/menu-6.svg"] },
-  { id: 7,  name: "بيتزا هوم",       category: "pizza",   phone1: "01000000007", address: "شارع المحافظة",  rating: 4.3, menuImages: ["images/menus/menu-7.svg"] },
-  { id: 8,  name: "بيتزا الإيطالي",  category: "pizza",   phone1: "01000000008", address: "ميدان المحطة",   rating: 4.7, menuImages: ["images/menus/menu-8.svg"] },
+  { id: 3,  name: "groza🐔",  img:"Groza/profile.jpg"  ,  category: "chicken", phone1: "01014010556", phone2: "01284111012",address: "امام جامع المجيدي",      rating: 4.0, menuImages: ["Groza/1.jpg","Groza/2.jpg"] },
+  { id: 4,  name: "أيمن🍔", img:"ايمن/Gemini_Generated_Image_ucom1bucom1bucom.jfif"  ,    category: "crepe", phone1: "01090751710",phone2: "01140008535", address: "ميدان الثانويه بنات",    rating: 3.8, menuImages: ["ايمن/1.jpg","ايمن/2.jpg"] },
+  { id: 5,  name: "ابو يوسف🍔",  img:"abo yousef/profile.jpg"  ,     category: "crepe",   phone1: "01004067743",phone2: "01286610995", address: "شارع الصابحه",        rating: 4.6, menuImages: ["abo yousef/671876787_1459403192312602_5963475134774213872_n.jpg"] },
+  { id: 6,  name: "ياسين",  img:"yassen/profile.jpg"  ,      category: "crepe",   phone1: "01152200201",  phone2: "01203139394",address: "شارع خمسة", rating: 4.1, menuImages: ["yassen/1.jpg"] },
+  { id: 7,  name: "الشرقاوي", img:"elshar2awy/Gemini_Generated_Image_cjtvp6cjtvp6cjtv.jfif"  ,      category: "tk",   phone1: "0115320266", address: "شارع خمسة",  rating: 4.3, menuImages: ["elshar2awy/1.jpg"] },
+  { id: 8,  name: " تاكل كبده", img:"tk/profile.jpg"  , category: "tk",   phone1: "01119575787", phone2: "01095579998",address: "قبل كافيه منديلا",   rating: 4.7, menuImages: ["/tk/1.jpg"] },
 ];
 
 /* =========================================================
@@ -166,3 +165,22 @@ modalEl.addEventListener("click", e => {
    6) التشغيل أول مرة
    ========================================================= */
 updateUI();
+
+	let btn = document.getElementById("btn");
+
+window.onscroll = function(){
+    if (window.scrollY >= 600){
+        btn.style.display="block";
+        
+    }
+    else{
+        btn.style.display="none";
+    }
+};
+btn.onclick = function(){
+    window.scrollTo({
+        left:0,
+        top: 0,
+        behavior:"smooth"
+    })
+}

@@ -67,7 +67,7 @@ background-image:
   flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 14px;
-  font-size: 12px;
+  font-size: 10px;
 }
 .filter-btn {
   padding: 8px 18px;
@@ -215,4 +215,15 @@ color: black;}
   .card p { font-size: .85rem; }
   .card .tag { font-size: .75rem; }
   .top h1 { font-size: 1.6rem; }
+}
+.up{
+position: fixed;
+    right: 10px;
+    bottom: 10px;
+    font-size: 35px;
+    color: black;
+    background-color: transparent;
+    z-index: 200;
+    cursor: pointer;
+    display: none;
 }
