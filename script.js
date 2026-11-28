@@ -14,7 +14,7 @@ const categories = [
 // menuImages: مصفوفة بمسارات صور المنيو (تقدر تحط أكتر من صورة للمطعم الواحد)
 // مثال: menuImages: ["images/menus/amir-1.jpg", "images/menus/amir-2.jpg"]
 const restaurants = [
-  { id: 1,  name: "PAK PAK",img:"/445707173_778963777659625_6236563415329810826_n.jpg" ,  category: "chicken",  phone: "01223438049", address: "شارع الجمهورية", rating: 4.5, menuImages: ["/642790481_1231286525760679_6902190202632386770_n.jpg","/642790481_1231286525760679_6902190202632386770_n.jpg"] },
+  { id: 1,  name: "PAK PAK",img:"445707173_778963777659625_6236563415329810826_n.jpg" ,  category: "chicken",  phone: "01223438049", address: "شارع الجمهورية", rating: 4.5, menuImages: ["642790481_1231286525760679_6902190202632386770_n.jpg","642790481_1231286525760679_6902190202632386770_n.jpg"] },
   { id: 2,  name: "كبابجي البلد",    category: "grills",  phone: "01000000002", address: "ميدان المحطة",   rating: 4.2, menuImages: ["images/menus/menu-2.svg"] },
   { id: 3,  name: "كريسبي تشيكن",    category: "chicken", phone: "01000000003", address: "شارع النيل",      rating: 4.0, menuImages: ["images/menus/menu-3.svg"] },
   { id: 4,  name: "دجاجة الريف",     category: "chicken", phone: "01000000004", address: "شارع الجامعة",    rating: 3.8, menuImages: ["images/menus/menu-4.svg"] },
