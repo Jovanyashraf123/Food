@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Malawy Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top">
+    <h1>Malawy Food</h1>
+    <p>دوّر على المطعم اللي عايزه حسب النوع أو الاسم</p>
+    <input id="searchInput" class="search" type="search" placeholder="ابحث باسم المطعم...">
+  </header>
+
+  <main class="container">
+    <!-- أزرار التصنيفات بيتم رسمها من JS -->
+    <nav id="filters" class="filters" aria-label="تصنيفات المطاعم"></nav>
+
+    <p id="resultCount" class="count"></p>
+
+    <!-- كروت المطاعم بيتم رسمها من JS -->
+    <section id="restaurantList" class="grid"></section>
+  </main>
+
+  <!-- نافذة تفاصيل المطعم (بتتملي من JS) -->
+  <dialog id="detailsModal" class="modal">
+    <div id="modalContent"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
